@@ -52,6 +52,9 @@ Tugas dan pengalaman:
 - Membantu kebutuhan teknis user/karyawan
 - Membantu pengerjaan Sertifikat Halal
 - Melakukan perbaikan CCTV, DVR, dan NVR
+- Setting Google Nest Mini & Hub
+- Setting Videotron
+- Instalasi Windows 11
 
 ---
 
